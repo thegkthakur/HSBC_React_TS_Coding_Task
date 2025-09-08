@@ -7,7 +7,7 @@ import CharacterPage from './pages/CharacterPage'
 
 const queryClient = new QueryClient()
 
-// Root route with layout
+
 const rootRoute = createRootRoute({
   component: () => (
     <div className="container" data-testid="app-root">
